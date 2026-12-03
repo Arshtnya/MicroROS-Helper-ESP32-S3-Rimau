@@ -1,6 +1,5 @@
 
-
-# A small Arduino library of **plain C-style functions** on top of `micro_ros_arduino`, so using micro-ROS on an ESP32 is just `ros_begin_wifi()`, `ros_publish_int()` and `ros_spin()`. No classes, no templates.
+A small Arduino library of **plain C-style functions** on top of `micro_ros_arduino`, so using micro-ROS on an ESP32 is just `ros_begin_wifi()`, `ros_publish_int()` and `ros_spin()`. No classes, no templates.
 
 Target setup: **ESP32-S3 · Arduino IDE on Windows · ROS 2 Jazzy (in WSL2)**.
 
